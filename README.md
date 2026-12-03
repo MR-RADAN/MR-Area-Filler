@@ -43,5 +43,9 @@
 
 Minecraft Bedrock, Bedrock add-on, area filler, fill tool, fill 3D area, building tool, hole filler, behavior pack.
 
+## More MR add-ons
+
+Browse the [MR Minecraft Bedrock Add-ons collection](https://github.com/MR-RADAN/MR-Minecraft-Addons) for more projects and direct downloads.
+
 **Creator:** MR  
 **Project:** [MR-RADAN on GitHub](https://github.com/MR-RADAN)
